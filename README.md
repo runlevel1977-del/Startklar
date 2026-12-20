@@ -4,8 +4,6 @@ Startklar is a Mac app for waking NAS devices, watching the local network speed,
 
 The interface is available in **English** and **German**. Further NAS tools and apps are on the developer page: [github.com/runlevel1977-del](https://github.com/runlevel1977-del).
 
-![Startklar desktop widget](screenshots/startklar-desktop-widget.jpg)
-
 ## Download
 
 | What you need | Where to go |
@@ -46,8 +44,6 @@ Open the window again from the Startklar icon in the menu bar. **Quit** / **Been
 - Start at login, if that option is on.
 
 ## Devices and network
-
-![Devices in German](screenshots/startklar-devices-de.png)
 
 ![Devices in English](screenshots/startklar-devices-en.png)
 
@@ -90,8 +86,6 @@ Drag the widget by the speed bar at the top. Closing the Startklar window leaves
 Signing from the widget asks for confirmation first. Sign only if this certificate is already in the BIOS, or if Secure Boot is still off.
 
 ## Secure Boot
-
-![Secure Boot in German](screenshots/startklar-secure-boot-de.png)
 
 ![Secure Boot in English](screenshots/startklar-secure-boot-en.png)
 
@@ -232,8 +226,6 @@ Das Fenster öffnest du wieder über das Startklar-Symbol in der Menüleiste. **
 
 ![Geräte auf Deutsch](screenshots/startklar-devices-de.png)
 
-![Geräte auf Englisch](screenshots/startklar-devices-en.png)
-
 Der Tab **Geräte** zeigt Uhrzeit, Datum und die aktuelle Netzwerkgeschwindigkeit.
 
 ### NAS wecken
@@ -275,8 +267,6 @@ Signieren aus dem Widget fragt vorher nach. Signiere nur, wenn dieses Zertifikat
 ## Secure Boot
 
 ![Secure Boot auf Deutsch](screenshots/startklar-secure-boot-de.png)
-
-![Secure Boot auf Englisch](screenshots/startklar-secure-boot-en.png)
 
 Der Tab **Secure Boot** ist eine eigene Seite, weil dieser Teil länger und vorsichtiger ist als das Wecken eines NAS. Die App erzeugt den Schlüssel, schreibt nur das Zertifikat auf den Stick und signiert OpenCore erst nach einer Prüfung an Kopien. Der private Schlüssel bleibt auf dem Mac unter `~/Library/Application Support/Startklar/keys` und wird von Time Machine ausgenommen.
 
