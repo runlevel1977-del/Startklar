@@ -4,6 +4,8 @@ Startklar is a Mac app for waking NAS devices, watching the local network speed,
 
 The interface is available in **English** and **German**. Further NAS tools and apps are on the developer page: [github.com/runlevel1977-del](https://github.com/runlevel1977-del).
 
+![Startklar desktop widget](screenshots/startklar-desktop-widget.jpg)
+
 ## Download
 
 | What you need | Where to go |
